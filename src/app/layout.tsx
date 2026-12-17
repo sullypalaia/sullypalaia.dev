@@ -3,6 +3,7 @@ import Navbar from "@/src/components/Navbar"
 import Footer from "@/src/components/Footer"
 import "@/src/styles/globals.css"
 import { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/react";
 
 export const metadata: Metadata = {
   title: "Sully Palaia",
@@ -14,6 +15,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
     >
+      <Analytics />
       <body className={hanken.className}>
         <Navbar />
         <main>{children}</main>
